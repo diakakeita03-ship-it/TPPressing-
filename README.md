@@ -25,9 +25,10 @@ Projet portant sur la gestion d'un pressing en programmation orientée objet.
 - Git et GitHub
 
 ## Lancer le projet
-1. Cloner le dépôt.
-2. Ouvrir le dossier dans NetBeans.
-3. Exécuter la classe `Main`.
+1. Télécharger le dépôt (Code → Download ZIP) et le décompresser.
+2. Dans NetBeans : créer un projet Java (Java Application), nommé `tppressing`.
+3. Copier les fichiers du dossier `src/` dans le package `tppressing`.
+4. Exécuter la classe `TPpressing`.
 
 ## Auteur
 - Diaka Keita
