@@ -10,9 +10,14 @@ Projet portant sur la gestion d'un pressing en programmation orientée objet.
 - Suivre le projet avec Git et GitHub.
 
 ## Fonctionnalités réalisées
-- <à compléter selon ton code>
-- <à compléter selon ton code>
-- <à compléter selon ton code>
+- Création d'un établissement avec une grille de tarifs (lavage, séchage, détachage, repassage).
+- Dépôt d'un vêtement.
+- Retrait d'un vêtement.
+- Liste des dépôts d'une date donnée.
+- Liste des dépôts d'un client entre deux dates.
+- Affichage de l'établissement.
+- Menu en console.
+- Sauvegarde des clients et des dépôts dans des fichiers, rechargés au lancement suivant.
 
 ## Technologies utilisées
 - Java
@@ -25,4 +30,4 @@ Projet portant sur la gestion d'un pressing en programmation orientée objet.
 3. Exécuter la classe `Main`.
 
 ## Auteur
-- Diaka
+- Diaka Keita
